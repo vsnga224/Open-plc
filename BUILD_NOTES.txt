@@ -1,0 +1,7 @@
+Build notes
+- Flutter stable / Dart 3.3+ required.
+- Android release workflow: .github/workflows/android.yml
+- Run: flutter pub get && flutter analyze && flutter test && flutter build apk --release
+- This environment did not have Flutter/Dart installed; local compile/test has not been run here.
+- Do not call the educational wiring inspector a certified electrical validator.
+- Physical PLC communication, FBD/SFC runtime, full IEC ST conformance and safety-rated control are not implemented.
